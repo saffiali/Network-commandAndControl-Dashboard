@@ -1,0 +1,18 @@
+services:
+  network-c2-dashboard:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: network-c2-dashboard
+    restart: unless-stopped
+    ports:
+      - "${PORT:-8000}:8000"
+    environment:
+      PIHOLE_BASE_URL: "${PIHOLE_BASE_URL:-http://pi.hole}"
+      PIHOLE_PASSWORD: "${PIHOLE_PASSWORD:-}"
+      PIHOLE_DEMO_MODE: "${PIHOLE_DEMO_MODE:-false}"
+      DASHBOARD_ADMIN_PASSWORD: "${DASHBOARD_ADMIN_PASSWORD:-}"
+      LOG_LEVEL: "${LOG_LEVEL:-INFO}"
+      SQLITE_PATH: "/app/data/ncc.db"
+    volumes:
+      - ./data:/app/data
