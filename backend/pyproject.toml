@@ -1,7 +1,7 @@
 [project]
-name = "network-c2-dashboard"
+name = "pidashboard"
 version = "1.0.0"
-description = "Pi-hole v6 Network Command, Device Usage Insights & Parental Control Dashboard"
+description = "PiDashboard — Pi-hole v6 Network Monitoring, Device Usage Insights & Parental Control Dashboard"
 requires-python = ">=3.11"
 dependencies = [
     "fastapi>=0.115.0",

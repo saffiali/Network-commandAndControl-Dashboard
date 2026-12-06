@@ -20,7 +20,7 @@ class Settings(BaseSettings):
         extra="ignore",
     )
 
-    app_name: str = "Pi-hole Network Command & Parental Control"
+    app_name: str = "PiDashboard"
     log_level: str = Field(default="INFO", alias="LOG_LEVEL")
 
     pihole_base_url: str = Field(

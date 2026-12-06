@@ -1,6 +1,6 @@
-# Network Command & Parental Control Dashboard for Pi-hole v6
+# PiDashboard
 
-A self-hosted, device-centric **Network Monitoring & Parental Control Dashboard** built natively on top of **Pi-hole v6** (`pihole-FTL` REST API).
+**PiDashboard** is a self-hosted, device-centric **Network Monitoring & Parental Control Dashboard** built natively on top of **Pi-hole v6** (`pihole-FTL` REST API).
 
 While Pi-hole's built-in admin interface focuses on raw DNS tables and low-level group IDs, this control plane turns Pi-hole v6 into an intuitive household dashboard for inspecting per-device internet activity, pausing internet access on timers, and blocking specific apps, categories, or websites per device or profile.
 

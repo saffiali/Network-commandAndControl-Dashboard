@@ -1,1 +1,1 @@
-"""Network Command & Parental Control Dashboard backend package."""
+"""PiDashboard backend package."""

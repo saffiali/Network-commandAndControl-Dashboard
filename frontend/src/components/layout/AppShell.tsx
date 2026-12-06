@@ -122,7 +122,7 @@ export const AppShell: React.FC<AppShellProps> = ({
               </div>
               <div className="min-w-0">
                 <span className="block truncate text-sm font-semibold tracking-tight text-ink-primary">
-                  Network Command &amp; Parental Control
+                  PiDashboard
                 </span>
                 <span className="block truncate text-xs text-ink-secondary font-mono">
                   {demoMode ? "Interactive Demo Sandbox" : piholeUrl}
@@ -356,7 +356,7 @@ export const AppShell: React.FC<AppShellProps> = ({
       <footer className="border-t border-hairline bg-surface py-4">
         <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-2 px-4 text-xs text-ink-secondary sm:flex-row sm:px-6 lg:px-8">
           <span>
-            Pi-hole v6 Network Monitoring &amp; Parental Admin Control Plane
+            PiDashboard &mdash; Pi-hole v6 Network Monitoring &amp; Parental Control
           </span>
           <span className="font-mono">
             Non-destructive group namespace: ncc_*

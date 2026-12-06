@@ -1,9 +1,9 @@
 services:
-  network-c2-dashboard:
+  pidashboard:
     build:
       context: .
       dockerfile: Dockerfile
-    container_name: network-c2-dashboard
+    container_name: pidashboard
     restart: unless-stopped
     ports:
       - "${PORT:-8000}:8000"

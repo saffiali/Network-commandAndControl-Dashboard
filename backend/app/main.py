@@ -56,7 +56,7 @@ def create_app(custom_settings: Settings | None = None) -> FastAPI:
         container = build_container(settings)
         app.state.container = container
         logger.info(
-            "Starting Network Command & Parental Control backend",
+            "Starting PiDashboard backend",
             extra={
                 "context": {
                     "pihole_base_url": container.pihole.base_url,
@@ -106,7 +106,7 @@ def create_app(custom_settings: Settings | None = None) -> FastAPI:
 
     @app.get("/api/v1/health", tags=["health"])
     def healthcheck() -> dict[str, str]:
-        return {"status": "ok", "service": "network-c2-dashboard"}
+        return {"status": "ok", "service": "pidashboard"}
 
     app.include_router(auth_router)
     app.include_router(overview_router)

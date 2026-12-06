@@ -9,16 +9,16 @@ if [[ ! -f "$ROOT_DIR/.env" && -f "$ROOT_DIR/.env.example" ]]; then
 fi
 
 if [[ ! -d "$ROOT_DIR/frontend/dist" ]]; then
-  echo "[NCC] Building frontend bundle..."
+  echo "[PiDashboard] Building frontend bundle..."
   (cd "$ROOT_DIR/frontend" && npm install && npm run build)
 fi
 
 if [[ ! -x "$ROOT_DIR/backend/.venv/bin/uvicorn" ]]; then
-  echo "[NCC] Provisioning Python virtual environment..."
+  echo "[PiDashboard] Provisioning Python virtual environment..."
   (cd "$ROOT_DIR/backend" && uv venv .venv && uv pip install --python .venv/bin/python -e .)
 fi
 
-echo "[NCC] Network Command & Parental Control Dashboard starting at http://localhost:${PORT}"
+echo "[PiDashboard] Starting at http://localhost:${PORT}"
 exec "$ROOT_DIR/backend/.venv/bin/uvicorn" app.main:app \
   --app-dir "$ROOT_DIR/backend" \
   --host 0.0.0.0 \

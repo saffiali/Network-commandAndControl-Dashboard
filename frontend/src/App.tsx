@@ -286,7 +286,7 @@ export const App: React.FC = () => {
   if (booting) {
     return (
       <div className="min-h-screen flex items-center justify-center bg-canvas text-sm text-ink-secondary">
-        Initializing Network Command &amp; Control...
+        Initializing PiDashboard...
       </div>
     );
   }

@@ -124,8 +124,8 @@ export const SetupAndLoginPage: React.FC<SetupAndLoginPageProps> = ({
           </div>
           <h1 className="text-xl font-semibold tracking-tight text-ink-primary">
             {setupRequired
-              ? "Set Up Network Command & Parental Control"
-              : "Unlock Parental Admin Dashboard"}
+              ? "Set Up PiDashboard"
+              : "Unlock PiDashboard"}
           </h1>
           <p className="mt-1.5 text-sm text-ink-secondary">
             {setupRequired
